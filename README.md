@@ -8,6 +8,7 @@ Status: planning. Nothing here has been run on a model yet.
 - [Camera and impact direction](studio/direction.md)
 - [Character sheet template](studio/character-sheet.md)
 - [Test scene](studio/test-scene.md)
+- [Tools shortlist](studio/tools.md)
 
 ## Pipeline
 
